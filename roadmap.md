@@ -2,7 +2,7 @@
 ## GitHub Pages publishing
 - [x] Create the public GNVX/del-vista-vegas repository.
 - [x] Add a separate static publishing target and repository-aware links without changing Lovable hosting.
-- [ ] Upload the source and enable GitHub Pages automatic publishing.
+- [x] Upload the source and enable GitHub Pages automatic publishing.
 - [ ] Verify the published website, all four designs, photos, film and contact links.
 
 - [x] Enlarge the film presentation.

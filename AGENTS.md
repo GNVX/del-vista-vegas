@@ -42,3 +42,4 @@ use the editor.
 - Scope V4 materials and motion to `.property-v4` in the global stylesheet; why: architectural presentation changes must not restyle the earlier designs.
 - Property facts share verified values but branch their composition by presentation version; why: comparing designs requires distinct anatomy, not just color swaps.
 - Keep GitHub Pages in a separate static build configuration, prerender every property route, and use Vite's BASE_URL for router and public assets; why: repository-subpath hosting must work without changing the Lovable server target.
+- Resolve asset pointers to the public published media origin only in the GitHub build; why: GitHub Pages cannot serve Lovable's relative media endpoint and original asset identities must remain unchanged.

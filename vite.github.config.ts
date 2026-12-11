@@ -6,6 +6,17 @@ const basepath = "/del-vista-vegas";
 export default defineConfig({
   nitro: false,
   vite: { base: `${basepath}/` },
+  plugins: [{
+    name: "github-public-media",
+    enforce: "pre",
+    transform(code, id) {
+      if (!id.endsWith(".asset.json")) return;
+      const asset = JSON.parse(code) as { url?: string };
+      if (!asset.url?.startsWith("/__l5e/assets-v1/")) return;
+      asset.url = `https://del-vista-desert-estate.lovable.app${asset.url}`;
+      return { code: JSON.stringify(asset), map: null };
+    },
+  }],
   tanstackStart: {
     server: { entry: "server" },
     router: { basepath },
